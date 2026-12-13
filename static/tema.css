@@ -1,0 +1,18 @@
+/* Colores de Sofía Calzados: fucsia del logo y gris berenjena. */
+:root {
+  --side1:#241d28; --side2:#5a2f49; --side-txt:#fff4f9; --side-sub:#f7c3da;
+  --top:#2b2330; --top2:#b8406f;
+  --bg:#fdf5f9; --borde:#f1dbe6; --txt:#2b2330; --txt2:#7a6874;
+  --pri:#e0457f; --pri2:#c13368; --rosa:#f2779f;
+}
+#side { background:linear-gradient(170deg, var(--side1) 0%, #3b2639 55%, var(--side2) 100%); }
+#side .logo { background:#fff; box-shadow:0 4px 14px rgba(0,0,0,.35); border-radius:50%; overflow:hidden; width:78px; height:78px; }
+#side .logo img { width:100%; height:100%; display:block; object-fit:cover; }
+body.mini #side .logo { width:46px; height:46px; border-radius:50%; }
+.mi.act { box-shadow:inset 3px 0 0 #f7c3da; }
+#flyout { background:linear-gradient(170deg, #2b2330, #5a2f49); }
+#flyout .ft { color:#f7c3da; }
+.cat-online { border-left:4px solid var(--pri); }
+.cat-online input { padding:9px 10px; border:1px solid var(--borde); border-radius:8px; background:var(--card2); color:var(--txt); }
+a.btn { text-decoration:none; }
+@media (max-width:900px) { .kpis { grid-template-columns:1fr 1fr; gap:10px; } .kpi b { font-size:19px; } }
